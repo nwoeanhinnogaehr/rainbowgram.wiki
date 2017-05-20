@@ -1,0 +1,1 @@
+Inspiration: https://github.com/tensorflow/magenta/blob/master/magenta/models/nsynth/utils.py#L130
