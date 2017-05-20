@@ -1,1 +1,1 @@
-Inspiration: https://github.com/tensorflow/magenta/blob/master/magenta/models/nsynth/utils.py#L130
+Inspiration: https://arxiv.org/abs/1704.01279, https://github.com/tensorflow/magenta/blob/master/magenta/models/nsynth/utils.py#L130
